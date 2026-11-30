@@ -1,0 +1,41 @@
+system: "base24"
+name: "Moonfang"
+slug: "moonfang"
+author: "OldJobobo"
+variant: "dark"
+
+# Authored alongside colors.toml: 24 distinct colors, with a warm neutral ramp.
+# Base02 is the neutral selection surface; Omarchy's explicit UI selection pair
+# retains the steel accent and dark ink. Bright accents lift OKLab L by 0.13
+# while preserving a/b; rounded sRGB values are checked after conversion.
+# Bright white extends warm moonbone rather than becoming a cold pure white.
+palette:
+  # --- moonless fen / weathered hide ramp ---
+  base00: "#141311" # Fen Night       - default background
+  base01: "#24211D" # Still Water     - lighter background
+  base02: "#312D28" # Bog Slate       - selection background
+  base03: "#4E4740" # Peat Smoke      - comments / muted text
+  base04: "#9F948A" # Weathered Hide  - dark foreground
+  base05: "#C6C1B8" # Old Moonbone    - default foreground
+  base06: "#D4CBBF" # Bared Fang      - light foreground
+  base07: "#E2DDD3" # Full Moon       - brightest foreground
+
+  # --- spoor beneath the hunter's moon ---
+  base08: "#8F4B3A" # Dried Blood     - red / error
+  base09: "#B5875E" # Reed Lantern    - orange / warning
+  base0A: "#B39B5E" # Marsh Gold      - yellow
+  base0B: "#9FB07A" # Fen Lichen      - green
+  base0C: "#7A6A58" # Drowned Bark    - cyan
+  base0D: "#8A949E" # Tarnished Steel - blue
+  base0E: "#B08A72" # Winter Pelt     - purple
+  base0F: "#5A4E2F" # Sunk Relic      - brown / special
+
+  # --- base24 extension ---
+  base10: "#0F0E0D" # Root Hollow     - darker background
+  base11: "#0A0A09" # Beneath the Fen - darkest background
+  base12: "#B9715F" # Open Wound      - bright red
+  base13: "#DDC486" # Lantern Flare   - bright orange / yellow
+  base14: "#C8DAA2" # Ghost Lichen    - bright green
+  base15: "#A1907D" # Pale Driftwood  - bright cyan
+  base16: "#B2BCC7" # Drawn Silver    - bright blue
+  base17: "#DAB299" # Moonstruck Pelt - bright purple
